@@ -1,0 +1,10 @@
+# gem5 statistics
+---------- Begin Simulation Statistics ----------
+system.cpu.icache.overallHits::total 7650000
+system.cpu.icache.overallMisses::total 350000
+system.cpu.dcache.overallHits::total 5980000
+system.cpu.dcache.overallMisses::total 520000
+system.l2cache.overallHits::total 805000
+system.l2cache.overallMisses::total 205000
+system.mem_ctrl.avgMemAccLat 137.0
+---------- End Simulation Statistics ----------
